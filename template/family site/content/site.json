@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "siteId": "our-family",
+  "title": { "he": "המשפחה שלנו" },
+  "publicTitle": { "he": "אתר משפחתי פרטי" },
+  "locale": "he",
+  "locales": ["he"],
+  "timezone": "Asia/Jerusalem",
+  "rootPersonIds": ["I1"],
+  "timeline": { "startYear": 1860 },
+  "privacy": { "livingPolicy": "placeholder" },
+  "features": { "worldEvents": false, "celebrations": false, "confidence": true },
+  "theme": { "accent": "#B07D2B", "paper": "#F4EFE4", "canvas": "#EBE4D4", "ink": "#26211A" }
+}

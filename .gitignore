@@ -1,0 +1,16 @@
+__pycache__/
+.DS_Store
+.writing
+node_modules/
+# Family data never enters this repository
+*.ged
+*.pdf
+*.jpg
+*.jpeg
+*.png
+*.zip
+*.dmg
+template/private/*
+!template/private/0 Read me first.md
+template/sources/captures/*
+!template/sources/captures/.gitkeep
